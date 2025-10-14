@@ -9,7 +9,7 @@ sidebarDepth: 0
 ## Requirements 
 
 - Microsoft Visual Studio (Tested with Visual Studio 2022)
-- CMake (Latest version recommended)
+- [CMake](https://cmake.org/download/) (Latest version recommended)
 - Git
 
 ## Install Oat++
